@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode build output and local user state
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.xcresult/
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Swift package and dependency build output
+.build/
+.swiftpm/xcode/xcuserdata/
+Pods/
+Carthage/Build/
+
+# Editor and temporary files
+.idea/
+*.swp
+*.swo
+*~
+*.log
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Local submission artifacts; keep source assets tracked
+/Submission/
+*.key
+*.pdf
+*.zip

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Workspace version="1.0">
+  <FileRef location="group:Projects/BindingExercises/Exercise_1_binding.xcodeproj" />
+  <FileRef location="group:Projects/Charts/ChartsGallery.xcodeproj" />
+  <FileRef location="group:Projects/ClockTabs/tabview_nov13.xcodeproj" />
+  <FileRef location="group:Projects/DataModels/01_Counter/CounterExample.xcodeproj" />
+  <FileRef location="group:Projects/DataModels/02_ShoppingList/ShoppingExample.xcodeproj" />
+  <FileRef location="group:Projects/DataModels/03_ObservationMigration/After/ObservationExample.xcodeproj" />
+  <FileRef location="group:Projects/DataModels/03_ObservationMigration/Before/ObservableObjectExample.xcodeproj" />
+  <FileRef location="group:Projects/DataModels/04_JSONPersistence/PersistenceExample.xcodeproj" />
+  <FileRef location="group:Projects/DataModels/05_SwiftDataNotes/NotesExample.xcodeproj" />
+  <FileRef location="group:Projects/DisclosureGroups/DisclosureGroup.xcodeproj" />
+  <FileRef location="group:Projects/Forms/form.xcodeproj" />
+  <FileRef location="group:Projects/Lists/ListUsingForEach/ListUsingForEach.xcodeproj" />
+  <FileRef location="group:Projects/Lists/List_oct14/practical1_oct14.xcodeproj" />
+  <FileRef location="group:Projects/Lists/list_friends/list_friends.xcodeproj" />
+  <FileRef location="group:Projects/Lists/list_menu/list_menu.xcodeproj" />
+  <FileRef location="group:Projects/Lists/list_setting/list_setting.xcodeproj" />
+  <FileRef location="group:Projects/Navigation/NavigationGallery.xcodeproj" />
+  <FileRef location="group:Projects/NavigationBars/NavigationBarDemo.xcodeproj" />
+  <FileRef location="group:Projects/Observation/ObservationGallery.xcodeproj" />
+  <FileRef location="group:Projects/Presentations/presentation_styles_nov3.xcodeproj" />
+  <FileRef location="group:Projects/StateAndBindings/oct_12_binding.xcodeproj" />
+  <FileRef location="group:Projects/SwiftUIPractice/SwiftUi_Practice1.xcodeproj" />
+  <FileRef location="group:Projects/TabViewExamples/TabView1.xcodeproj" />
+  <FileRef location="group:Projects/Tasks/Tasks.xcodeproj" />
+  <FileRef location="group:Projects/Toolbars/ToolbarSwiftUI.xcodeproj" />
+</Workspace>
