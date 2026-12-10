@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "chocolateCake.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
