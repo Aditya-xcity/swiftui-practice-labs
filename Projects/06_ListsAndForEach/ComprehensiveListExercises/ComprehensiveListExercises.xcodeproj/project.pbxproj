@@ -3,15 +3,15 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 110;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXFileReference section */
-		886A14EF307F40350047AE60 /* ListQuestionExercises.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ListQuestionExercises.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5755114307F403700D5B9BE /* ComprehensiveListExercises.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ComprehensiveListExercises.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		886A14F1307F40350047AE60 /* ListQuestionExercises */ = {
+		B5755116307F403700D5B9BE /* ComprehensiveListExercises */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Sources;
 			sourceTree = "<group>";
@@ -19,26 +19,28 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		886A14EC307F40350047AE60 /* Frameworks */ = {
+		B5755111307F403700D5B9BE /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
 			files = (
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		886A14E6307F40350047AE60 = {
+		B575510B307F403700D5B9BE = {
 			isa = PBXGroup;
 			children = (
-				886A14F1307F40350047AE60 /* ListQuestionExercises */,
-				886A14F0307F40350047AE60 /* Products */,
+				B5755116307F403700D5B9BE /* ComprehensiveListExercises */,
+				B5755115307F403700D5B9BE /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		886A14F0307F40350047AE60 /* Products */ = {
+		B5755115307F403700D5B9BE /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				886A14EF307F40350047AE60 /* ListQuestionExercises.app */,
+				B5755114307F403700D5B9BE /* ComprehensiveListExercises.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -46,76 +48,84 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		886A14EE307F40350047AE60 /* ListQuestionExercises */ = {
+		B5755113307F403700D5B9BE /* ComprehensiveListExercises */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 886A14FA307F40360047AE60 /* Build configuration list for PBXNativeTarget "ListQuestionExercises" */;
+			buildConfigurationList = B575511F307F403900D5B9BE /* Build configuration list for PBXNativeTarget "ComprehensiveListExercises" */;
 			buildPhases = (
-				886A14EB307F40350047AE60 /* Sources */,
-				886A14EC307F40350047AE60 /* Frameworks */,
-				886A14ED307F40350047AE60 /* Resources */,
+				B5755110307F403700D5B9BE /* Sources */,
+				B5755111307F403700D5B9BE /* Frameworks */,
+				B5755112307F403700D5B9BE /* Resources */,
 			);
 			buildRules = (
 			);
-			fileSystemSynchronizedGroups = (
-				886A14F1307F40350047AE60 /* ListQuestionExercises */,
+			dependencies = (
 			);
-			name = ListQuestionExercises;
-			productName = ListQuestionExercises;
-			productReference = 886A14EF307F40350047AE60 /* ListQuestionExercises.app */;
+			fileSystemSynchronizedGroups = (
+				B5755116307F403700D5B9BE /* ComprehensiveListExercises */,
+			);
+			name = ComprehensiveListExercises;
+			packageProductDependencies = (
+			);
+			productName = ComprehensiveListExercises;
+			productReference = B5755114307F403700D5B9BE /* ComprehensiveListExercises.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		886A14E7307F40350047AE60 /* Project object */ = {
+		B575510C307F403700D5B9BE /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2700;
-				LastUpgradeCheck = 2700;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
 				TargetAttributes = {
-					886A14EE307F40350047AE60 = {
-						CreatedOnToolsVersion = 27.0;
+					B5755113307F403700D5B9BE = {
+						CreatedOnToolsVersion = 26.2;
 					};
 				};
 			};
-			buildConfigurationList = 886A14EA307F40350047AE60 /* Build configuration list for PBXProject "ListQuestionExercises" */;
+			buildConfigurationList = B575510F307F403700D5B9BE /* Build configuration list for PBXProject "ComprehensiveListExercises" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 886A14E6307F40350047AE60;
+			mainGroup = B575510B307F403700D5B9BE;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 886A14F0307F40350047AE60 /* Products */;
+			productRefGroup = B5755115307F403700D5B9BE /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				886A14EE307F40350047AE60 /* ListQuestionExercises */,
+				B5755113307F403700D5B9BE /* ComprehensiveListExercises */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		886A14ED307F40350047AE60 /* Resources */ = {
+		B5755112307F403700D5B9BE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
 			files = (
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		886A14EB307F40350047AE60 /* Sources */ = {
+		B5755110307F403700D5B9BE /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
 			files = (
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		886A14F8307F40360047AE60 /* Debug configuration for PBXProject "ListQuestionExercises" */ = {
+		B575511D307F403900D5B9BE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -167,7 +177,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -178,7 +188,7 @@
 			};
 			name = Debug;
 		};
-		886A14F9307F40360047AE60 /* Release configuration for PBXProject "ListQuestionExercises" */ = {
+		B575511E307F403900D5B9BE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -224,7 +234,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -234,7 +244,7 @@
 			};
 			name = Release;
 		};
-		886A14FB307F40360047AE60 /* Debug configuration for PBXNativeTarget "ListQuestionExercises" */ = {
+		B5755120307F403900D5B9BE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -243,6 +253,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_CFBundleDisplayName = "List Exercises";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -253,7 +264,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.listquestionexercises;
+				PRODUCT_BUNDLE_IDENTIFIER = org.endgame.practical1oct14;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -265,7 +276,7 @@
 			};
 			name = Debug;
 		};
-		886A14FC307F40360047AE60 /* Release configuration for PBXNativeTarget "ListQuestionExercises" */ = {
+		B5755121307F403900D5B9BE /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -274,6 +285,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_CFBundleDisplayName = "List Exercises";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,7 +296,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.listquestionexercises;
+				PRODUCT_BUNDLE_IDENTIFIER = org.endgame.practical1oct14;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -299,24 +311,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		886A14EA307F40350047AE60 /* Build configuration list for PBXProject "ListQuestionExercises" */ = {
+		B575510F307F403700D5B9BE /* Build configuration list for PBXProject "ComprehensiveListExercises" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				886A14F8307F40360047AE60 /* Debug configuration for PBXProject "ListQuestionExercises" */,
-				886A14F9307F40360047AE60 /* Release configuration for PBXProject "ListQuestionExercises" */,
+				B575511D307F403900D5B9BE /* Debug */,
+				B575511E307F403900D5B9BE /* Release */,
 			);
+			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		886A14FA307F40360047AE60 /* Build configuration list for PBXNativeTarget "ListQuestionExercises" */ = {
+		B575511F307F403900D5B9BE /* Build configuration list for PBXNativeTarget "ComprehensiveListExercises" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				886A14FB307F40360047AE60 /* Debug configuration for PBXNativeTarget "ListQuestionExercises" */,
-				886A14FC307F40360047AE60 /* Release configuration for PBXNativeTarget "ListQuestionExercises" */,
+				B5755120307F403900D5B9BE /* Debug */,
+				B5755121307F403900D5B9BE /* Release */,
 			);
+			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 886A14E7307F40350047AE60 /* Project object */;
-	validationLevel = 1;
+	rootObject = B575510C307F403700D5B9BE /* Project object */;
 }

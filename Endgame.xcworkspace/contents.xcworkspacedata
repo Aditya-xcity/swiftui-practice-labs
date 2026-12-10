@@ -10,10 +10,10 @@
   <FileRef location="group:Projects/04_StateAndBinding/FriendList/FriendList.xcodeproj" />
   <FileRef location="group:Projects/04_StateAndBinding/SceneLifecycle/SceneLifecycle.xcodeproj" />
   <FileRef location="group:Projects/05_SwiftUIControls/ControlExercises/ControlExercises.xcodeproj" />
-  <FileRef location="group:Projects/06_ListsAndForEach/ComprehensiveListExercises/ListPracticalExamples.xcodeproj" />
+  <FileRef location="group:Projects/06_ListsAndForEach/ComprehensiveListExercises/ComprehensiveListExercises.xcodeproj" />
   <FileRef location="group:Projects/06_ListsAndForEach/ForEachList/ForEachList.xcodeproj" />
   <FileRef location="group:Projects/06_ListsAndForEach/FriendsList/FriendsList.xcodeproj" />
-  <FileRef location="group:Projects/06_ListsAndForEach/ListPracticalExercises/ListQuestionExercises.xcodeproj" />
+  <FileRef location="group:Projects/06_ListsAndForEach/ListPracticalExercises/ListPracticalExercises.xcodeproj" />
   <FileRef location="group:Projects/06_ListsAndForEach/MenuList/MenuList.xcodeproj" />
   <FileRef location="group:Projects/06_ListsAndForEach/SettingsList/SettingsList.xcodeproj" />
   <FileRef location="group:Projects/06_ListsAndForEach/TaskList/TaskList.xcodeproj" />
@@ -32,7 +32,7 @@
   <FileRef location="group:Projects/13_TabView/TabViewExamples/TabViewExamples.xcodeproj" />
   <FileRef location="group:Projects/14_Charts/ChartsGallery/ChartsGallery.xcodeproj" />
   <FileRef location="group:Projects/14_Charts/PieChartExamples/PieChartExamples.xcodeproj" />
-  <FileRef location="group:Projects/15_Forms/StudentAndEventForms/FormExamples.xcodeproj" />
+  <FileRef location="group:Projects/15_Forms/StudentAndEventForms/StudentAndEventForms.xcodeproj" />
   <FileRef location="group:Projects/16_DataModelsAndPersistence/DataModelsExamples/01_Counter/CounterExample.xcodeproj" />
   <FileRef location="group:Projects/16_DataModelsAndPersistence/DataModelsExamples/02_ShoppingList/ShoppingExample.xcodeproj" />
   <FileRef location="group:Projects/16_DataModelsAndPersistence/DataModelsExamples/03_ObservationMigration/After/ObservationExample.xcodeproj" />

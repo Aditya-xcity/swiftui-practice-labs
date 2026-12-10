@@ -1,6 +1,7 @@
 import SwiftUI
 
-@main struct FormsApp: App {
+@main
+struct StudentAndEventFormsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

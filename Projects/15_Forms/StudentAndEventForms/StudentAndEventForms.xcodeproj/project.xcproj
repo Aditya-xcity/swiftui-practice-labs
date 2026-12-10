@@ -11,20 +11,20 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Sources", "target-membership": [ "FormExamples" ] },
+    { "kind": "folder", "path": "Sources", "target-membership": [ "StudentAndEventForms" ] },
     {
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/FormExamples.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/StudentAndEventForms.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
       ],
     },
   ],
   "targets": [
     {
-      "name": "FormExamples",
+      "name": "StudentAndEventForms",
       "id": "000000000000000100000000",
-      "product": "Products/FormExamples.app",
+      "product": "Products/StudentAndEventForms.app",
       "product-type": "application",
       "build-phases": [
         "compile-sources",

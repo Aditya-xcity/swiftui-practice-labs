@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct ListPracticalExamplesApp: App {
+struct ComprehensiveListExercisesApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
