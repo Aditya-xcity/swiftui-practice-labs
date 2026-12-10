@@ -11,21 +11,21 @@ struct ToppersView: View {
                 ) {
                     DisclosureGroup("Class Toppers", isExpanded: $isExpanded) {
                         HStack {
-                            Text("Aarav Sharma")
+                            Text("Student 1")
                             Spacer()
                             Text("98%")
                                 .foregroundColor(.gray)
                         }
 
                         HStack {
-                            Text("Diya Verma")
+                            Text("Student 2")
                             Spacer()
                             Text("96%")
                                 .foregroundColor(.gray)
                         }
 
                         HStack {
-                            Text("Meera Joshi")
+                            Text("Student 3")
                             Spacer()
                             Text("95%")
                                 .foregroundColor(.gray)

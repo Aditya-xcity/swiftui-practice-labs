@@ -8,8 +8,8 @@ struct StudyTask: Identifiable, Codable {
 
 struct ContentView: View {
     @AppStorage("studyTasks") private var savedTasks = Data()
-    @AppStorage("profileName") private var name = "Aditya"
-    @AppStorage("profileEmail") private var email = "aditya@example.com"
+    @AppStorage("profileName") private var name = "Aditya Bhardwaj"
+    @AppStorage("profileEmail") private var email = "user@example.com"
     @State private var tasks = [
         StudyTask(title: "Complete SwiftUI Assignment"),
         StudyTask(title: "Practice TabView"),

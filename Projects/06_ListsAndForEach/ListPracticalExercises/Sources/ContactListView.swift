@@ -9,7 +9,7 @@ struct Contact: Identifiable {
 }
 
 struct ContactListView: View {
-    var Contacts = [Contact("Aditya Singhal"), Contact("Naitik Dhiman"), Contact("Priyanshu Sharma"), Contact("Rayyan Ul Haq")]
+    var Contacts = [Contact("Contact 1"), Contact("Contact 2"), Contact("Contact 3"), Contact("Contact 4")]
     var body: some View {
         NavigationView{
             List {

@@ -11,8 +11,8 @@ struct ControlledExpansion: View {
     @State private var isExpanded: Bool = false
 
     let toppers: [Toppers] = [
-        Toppers(name: "Aarav Sharma", marks: "98%"), Toppers(name: "Diya Verma", marks: "96%"),
-        Toppers(name: "Rohan Gupta", marks: "95%"),
+        Toppers(name: "Student 1", marks: "98%"), Toppers(name: "Student 2", marks: "96%"),
+        Toppers(name: "Student 3", marks: "95%"),
     ]
 
     var body: some View {

@@ -12,9 +12,9 @@ struct Topper: Identifiable {
 
 struct ControlledExpansionView: View {
     @State var isExpanded: Bool = false
-    let toppers: [Topper] = [Topper("Hrishabh Singh Negi", 96.7),
-                            Topper("Aditya Singhal", 93.2),
-                            Topper("Priyanshu Sharma", 89.9)]
+    let toppers: [Topper] = [Topper("Student 1", 96.7),
+                            Topper("Student 2", 93.2),
+                            Topper("Student 3", 89.9)]
 
     var body: some View {
         NavigationView{

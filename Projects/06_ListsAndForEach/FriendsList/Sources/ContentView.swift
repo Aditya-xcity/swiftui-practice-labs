@@ -8,8 +8,8 @@ struct Friend: Identifiable {
 struct ContentView: View {
 
     @State private var friends: [Friend] = [
-        Friend(name: "Advika"), Friend(name: "Samaksh"), Friend(name: "Abbhinav"),
-        Friend(name: "Aadya"), Friend(name: "Aayansh"),
+        Friend(name: "Friend 1"), Friend(name: "Friend 2"), Friend(name: "Friend 3"),
+        Friend(name: "Friend 4"), Friend(name: "Friend 5"),
     ]
 
     @State private var newFriend: String = ""

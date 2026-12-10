@@ -23,7 +23,7 @@ struct CourseListView: View {
         Course(
             title: "Swift Fundamentals",
             instructor: Instructor(
-                name: "Neha Sharma",
+                name: "Instructor 1",
                 bio: "10 years of iOS teaching."
             ),
             lessons: [
@@ -34,7 +34,7 @@ struct CourseListView: View {
         Course(
             title: "SwiftUI Essentials",
             instructor: Instructor(
-                name: "Aman Verma",
+                name: "Instructor 2",
                 bio: "iOS app developer and trainer."
             ),
             lessons: [
@@ -45,7 +45,7 @@ struct CourseListView: View {
         Course(
             title: "App Design",
             instructor: Instructor(
-                name: "Priya Singh",
+                name: "Instructor 3",
                 bio: "Mobile app interface designer."
             ),
             lessons: [

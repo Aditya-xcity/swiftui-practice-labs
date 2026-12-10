@@ -7,7 +7,7 @@ struct ProfileView: View {
             Form {
                 Section("Account") {
                     LabeledContent("Name", value: "Aditya")
-                    LabeledContent("Email", value: "aditya@example.com")
+                    LabeledContent("Email", value: "user@example.com")
                 }
             }
             .navigationTitle("Profile")

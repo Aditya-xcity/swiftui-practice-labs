@@ -9,7 +9,7 @@ struct GreetingView: View {
                 Text("Greeting App")
                     .font(.title2)
                     .bold()
-                TextField("Ada", text: $firstName)
+                TextField("Aditya", text: $firstName)
                     .frame(height: 40)
                     .clipShape(RoundedRectangle(cornerRadius: 5))
                     .padding(.horizontal)
@@ -17,7 +17,7 @@ struct GreetingView: View {
                         RoundedRectangle(cornerRadius: 5)
                             .strokeBorder(.gray, lineWidth: 1)
                     }
-                TextField("Lovelace", text: $lastName)
+                TextField("Bhardwaj", text: $lastName)
                     .frame(height: 40)
                     .clipShape(RoundedRectangle(cornerRadius: 5))
                     .padding(.horizontal)

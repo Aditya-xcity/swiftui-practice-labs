@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct LoginView: View {
-    @State private var username = "ada_l"
+    @State private var username = "aditya_bhardwaj"
     @State private var password = ""
 
     @FocusState private var focusedField: Field?

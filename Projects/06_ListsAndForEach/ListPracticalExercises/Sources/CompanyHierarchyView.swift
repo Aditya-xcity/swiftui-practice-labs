@@ -31,20 +31,20 @@ struct Employee: Identifiable {
     }
 }
 
-var team1: [Employee] = [Employee("Member", "Antriksh Rana", nil),
-                        Employee("Member", "Akhil Padiyar", nil)]
-var team2: [Employee] = [Employee("Member", "Hrishabh Singh Negi", nil),
-                        Employee("Member", "Saneep Singh", nil),
-                        Employee("Member", "Ishant Singh Bisht", nil)]
-var team3: [Employee] = [Employee("Member", "Aditya Bhardwaj", nil),
-                        Employee("Member", "Piyush Kharola", nil)]
-var managers: [Employee] = [Employee("Manager", "Priyanshu Sharma", team1),
-                            Employee("Manager", "Naitik Dhiman", team2),
-                            Employee("Manager", "Rayyan Ul Haq", team3)]
+var team1: [Employee] = [Employee("Member", "Employee 1", nil),
+                        Employee("Member", "Employee 2", nil)]
+var team2: [Employee] = [Employee("Member", "Employee 3", nil),
+                        Employee("Member", "Employee 4", nil),
+                        Employee("Member", "Employee 5", nil)]
+var team3: [Employee] = [Employee("Member", "Employee 6", nil),
+                        Employee("Member", "Employee 7", nil)]
+var managers: [Employee] = [Employee("Manager", "Employee 8", team1),
+                            Employee("Manager", "Employee 9", team2),
+                            Employee("Manager", "Employee 10", team3)]
 
 struct CompanyHierarchyView: View {
 
-    var company = [Employee("CEO", "Aditya Singhal", managers)]
+    var company = [Employee("CEO", "Employee 11", managers)]
     var body: some View {
         NavigationView{
             Section{

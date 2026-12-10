@@ -11,32 +11,32 @@ struct CompanyHierarchyView: View {
 
     let employee: [Employee] = [
         Employee(
-            name: "Rohan Mehta (CEO)",
+            name: "Employee 1 (CEO)",
             icon: "crown.fill",
             children: [
                 Employee(
-                    name: "Priya Nair (Manager)",
+                    name: "Employee 2 (Manager)",
                     icon: "person.2.fill",
                     children: [
                         Employee(
-                            name: "Aman Kapoor",
+                            name: "Employee 3",
                             icon: "person.fill",
                             children: nil
                         ),
                         Employee(
-                            name: "Kiran Das",
+                            name: "Employee 4",
                             icon: "person.fill",
                             children: nil
                         ),
                     ]
                 ),
                 Employee(
-                    name: "Sanjay Rao (Manager)",
+                    name: "Employee 5 (Manager)",
                     icon: "person.2.fill",
                     children: nil
                 ),
                 Employee(
-                    name: "Neha Iyer (Manager)",
+                    name: "Employee 6 (Manager)",
                     icon: "person.2.fill",
                     children: nil
                 ),

@@ -3,7 +3,8 @@ import SwiftUI
 struct StudentNames: View {
     var body: some View {
         let names: [String] = [
-            "Aman", "Riya", "Kabir", "Meera", "Rohan", "Sneha", "Vikram", "Ananya", "Ishaan", "Tanvi",
+            "Student 1", "Student 2", "Student 3", "Student 4", "Student 5",
+            "Student 6", "Student 7", "Student 8", "Student 9", "Student 10",
         ]
 
         List {

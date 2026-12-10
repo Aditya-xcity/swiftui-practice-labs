@@ -9,10 +9,10 @@ struct Contact: Identifiable, Hashable {
 
 struct ContactsView: View {
     let contacts = [
-        Contact(name: "Aman Verma", phone: "000-000-0001", city: "Delhi"),
-        Contact(name: "Priya Singh", phone: "000-000-0002", city: "Lucknow"),
-        Contact(name: "Rohit Sharma", phone: "000-000-0003", city: "Meerut"),
-        Contact(name: "Sana Khan", phone: "000-000-0004", city: "Saharanpur"),
+        Contact(name: "Contact 1", phone: "Not provided", city: "Delhi"),
+        Contact(name: "Contact 2", phone: "Not provided", city: "Lucknow"),
+        Contact(name: "Contact 3", phone: "Not provided", city: "Meerut"),
+        Contact(name: "Contact 4", phone: "Not provided", city: "Saharanpur"),
     ]
 
     var body: some View {

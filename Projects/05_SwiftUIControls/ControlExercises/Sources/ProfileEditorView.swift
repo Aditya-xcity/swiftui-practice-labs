@@ -1,8 +1,8 @@
 import SwiftUI
 
 struct ProfileEditorView: View {
-    @State private var name = "Ada Lovelace"
-    @State private var email = "ada.example"
+    @State private var name = "Aditya Bhardwaj"
+    @State private var email = "user@example.com"
     @State private var age = 28
     @State private var country = "India"
     @State private var isPublic = false

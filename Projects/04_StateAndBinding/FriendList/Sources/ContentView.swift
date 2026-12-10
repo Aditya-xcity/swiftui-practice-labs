@@ -10,7 +10,7 @@ struct Friend: Identifiable {
 
 struct ContentView: View {
     @State private var friendName: String = ""
-    @State var friends: [Friend] = [Friend("Priyanshu Sharma"), Friend("Naitik Dhiman"), Friend("Rayyan Ul Haq"), Friend("Sandeep Singh")]
+    @State var friends: [Friend] = [Friend("Friend 1"), Friend("Friend 2"), Friend("Friend 3"), Friend("Friend 4")]
     var body: some View {
         Text("Friend List")
             .font(.title)
